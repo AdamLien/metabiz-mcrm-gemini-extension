@@ -14,7 +14,7 @@ metabiz helps retail, restaurant and service businesses connect member managemen
 - Prepare member summaries and customer engagement proposals.
 - Review a proposed change or message in metabiz before explicitly executing it through MCP. Staging alone does not write or send.
 
-[Explore metabiz](https://metabiz.ai/) · [Book a consultation](https://metabiz.ai/contact) · [Product documentation](https://metabiz.ai/products/mcrm/chatgpt)
+[Explore metabiz](https://metabiz.ai/?utm_source=github&utm_medium=referral&utm_campaign=mcrm_gemini_cli&utm_content=company_website) · [Book a consultation](https://metabiz.ai/contact?utm_source=github&utm_medium=referral&utm_campaign=mcrm_gemini_cli&utm_content=consultation) · [Product documentation](https://metabiz.ai/products/mcrm/chatgpt?utm_source=github&utm_medium=referral&utm_campaign=mcrm_gemini_cli&utm_content=product_documentation)
 
 ## Install
 
